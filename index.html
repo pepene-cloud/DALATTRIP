@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}[hidden]{display:none!important}</style></head><body>
+<title>Đà Lạt đón năm mới</title>
+<meta name="claude:search" content="Kế hoạch đi Đà Lạt 2 người từ 30/12/2026 đến 3/1/2027. Hai thẻ Lịch trình và Chi phí: thêm, sửa, xóa, đánh dấu đã đi hoặc đã chi, chia tiền cho hai người.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap">
+<style>
+/* Một cột: bìa trời đêm, 4 con số, 2 thẻ; lịch trình là một đường đi theo giờ */
+:root{--bg:#f4ebdd;--card:#fffaf2;--fg:#3d2a1d;--mute:#7a6250;--line:#dcc7aa;--pine:#7a4a2b;--on-pine:#fff8ee;--bloom:#9c4f55;--sun:#d9909a;--warn:#a63d2a;--sky1:#fbf3e6;--sky2:#ecd5b5;--tree1:#8a9a72;--tree2:#4f6247;--wood:#8b5e3c;--petal:#e7a1ac;
+--display:"Fraunces",Georgia,serif;--body:"Be Vietnam Pro",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1e1611;--card:#2b2019;--fg:#f4e7d5;--mute:#bfa891;--line:#4a382b;--pine:#d9a877;--on-pine:#25190f;--bloom:#eeb0b7;--sun:#eeb0b7;--warn:#ff9d85;--sky1:#2a1d15;--sky2:#4a3323;--tree1:#52633f;--tree2:#2f3d28;--wood:#a8774f;--petal:#e7a1ac;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1e1611;--card:#2b2019;--fg:#f4e7d5;--mute:#bfa891;--line:#4a382b;--pine:#d9a877;--on-pine:#25190f;--bloom:#eeb0b7;--sun:#eeb0b7;--warn:#ff9d85;--sky1:#2a1d15;--sky2:#4a3323;--tree1:#52633f;--tree2:#2f3d28;--wood:#a8774f;--petal:#e7a1ac;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:15px/1.55 var(--body)}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 56px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+.hero{position:relative;background:linear-gradient(var(--sky1),var(--sky2));border:6px solid var(--wood);border-radius:22px;padding:112px 20px 0;overflow:hidden}
+.hero h1{font-size:clamp(30px,8vw,46px);line-height:1.15;font-weight:600;position:relative}
+.hero p{margin:6px 0 0;color:var(--mute);position:relative}
+.hero .cd{display:inline-block;position:relative;margin-top:12px;background:var(--pine);color:var(--on-pine);border-radius:99px;padding:3px 12px;font-weight:600;font-size:13px}
+.forest{display:block;width:calc(100% + 40px);height:124px;margin:0 -20px}
+.branch{position:absolute;top:-4px;right:-4px;width:min(200px,52%)}
+.petals i{position:absolute;top:-12px;width:9px;height:12px;border-radius:80% 0;background:var(--petal);animation:fall 9s linear infinite;opacity:.85}
+.petals i:nth-child(1){left:8%;animation-delay:-1s}.petals i:nth-child(2){left:24%;animation-delay:-6s;animation-duration:11s}
+.petals i:nth-child(3){left:41%;animation-delay:-3s}.petals i:nth-child(4){left:57%;animation-delay:-8s;animation-duration:12s}
+.petals i:nth-child(5){left:70%;animation-delay:-2s;animation-duration:10s}.petals i:nth-child(6){left:83%;animation-delay:-5s}
+.petals i:nth-child(7){left:92%;animation-delay:-7s;animation-duration:13s}
+@keyframes fall{to{transform:translate(-40px,420px) rotate(320deg)}}
+@media (prefers-reduced-motion:reduce){.petals{display:none}}
+h2::before,h3::before{content:"";display:inline-block;width:.6em;height:.8em;margin-right:8px;border-radius:80% 0;background:var(--petal);transform:rotate(-15deg)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
+@media (max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat,.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0}
+.stat span,.mute{color:var(--mute);font-size:13px}
+.stat b{display:block;font:600 19px var(--display);font-variant-numeric:tabular-nums}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:8px 0;z-index:5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 14px}
+button.pri,.tabs button[aria-selected="true"]{background:var(--pine);border-color:var(--pine);color:var(--on-pine);font-weight:600}
+button.link{border:0;background:none;padding:2px 6px;color:var(--mute);font-size:13px;text-decoration:underline}
+:focus-visible{outline:2px solid var(--bloom);outline-offset:2px}
+.head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+h2{font-size:22px}
+h3{font-size:18px;margin:22px 0 8px;color:var(--bloom)}
+ol{list-style:none;margin:0;padding:0}
+.it{display:grid;grid-template-columns:48px 22px 1fr;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:8px}
+.it time{font-weight:600;font-variant-numeric:tabular-nums;color:var(--pine)}
+.it>div,.ex>div{min-width:0;overflow-wrap:anywhere}
+input[type=checkbox]{width:19px;height:19px;margin:2px 0 0;accent-color:var(--pine)}
+.done strong{text-decoration:line-through;color:var(--mute)}
+.tag{font-size:12px;border:1px solid var(--sun);border-radius:99px;padding:0 8px;margin-left:6px;white-space:nowrap}
+a{color:var(--bloom)}
+.acts{margin-top:2px;display:flex;flex-wrap:wrap;gap:4px;align-items:center;font-size:13px}
+.ex{display:flex;justify-content:space-between;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:8px}
+.amt{font-weight:600;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:7px;background:var(--line);border-radius:9px;overflow:hidden;margin:3px 0 10px}
+.bar i{display:block;height:100%;background:var(--bloom)}
+.row{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:560px){.two{grid-template-columns:1fr}}
+label{display:block;font-size:13px;color:var(--mute);margin-bottom:10px}
+input:not([type=checkbox]),select,textarea{display:block;width:100%;margin-top:3px;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:8px}
+dialog{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:14px;width:min(440px,calc(100% - 32px));padding:18px}
+dialog::backdrop{background:#0008}
+.note{margin-top:22px;font-size:13px;color:var(--mute)}
+.tabs button{border:2px solid var(--wood)}
+.tabs button[aria-selected="true"]{background:repeating-linear-gradient(177deg,#7a4a2b 0 7px,#6c4025 7px 9px,#83522f 9px 16px);border-color:#5a341d;color:#fff8ee}
+.stat,.box,.it,.ex{box-shadow:0 2px 0 var(--line)}
+.stat{border-top:5px solid var(--wood)}
+.foot{display:block;width:100%;height:90px;margin-top:20px}
+.money{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0 4px;padding-top:8px;border-top:1px dashed var(--line)}
+.money label{margin:0}
+.money input:not([type=checkbox]){width:130px;margin:0;padding:5px 8px}
+.when{font-size:12.5px;font-weight:600;color:var(--bloom)}
+.pay{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:6px}
+.pay select:not([type=checkbox]){width:auto;margin:0;padding:5px 8px}
+.pay label{display:flex;align-items:center;gap:6px;margin:0}
+.pay input{margin:0}
+.addday{display:block;width:100%;border:2px dashed var(--line);background:none;color:var(--pine);font-weight:600}
+.daysum{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.daysum button{text-align:left;padding:10px 12px}
+.daysum span{display:block;font-size:13px;color:var(--mute)}
+.daysum b{font-variant-numeric:tabular-nums}
+.grp{display:flex;justify-content:space-between;align-items:center;gap:10px;scroll-margin-top:calc(64px + env(safe-area-inset-top,0px))}
+.grp span:first-child{margin-right:auto}
+</style>
+<div class="wrap">
+<header class="hero">
+  <h1>Đà Lạt đón năm mới</h1>
+  <p>Sài Gòn → Đà Lạt, 2 người, tối thứ Tư 30/12/2026 đến Chủ nhật 3/1/2027</p>
+  <span class="cd" id="cd"></span>
+  <svg class="forest" viewBox="0 0 700 124" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect x="37" y="100" width="6" height="12" fill="var(--wood)"/><path fill="var(--tree1)" d="M40 50L50 74H30ZM40 61L53 88H27ZM40 75L56 105H24Z"/><rect x="147" y="101" width="6" height="11" fill="var(--wood)"/><path fill="var(--tree1)" d="M150 58L158 79H142ZM150 68L161 91H139ZM150 80L164 106H136Z"/><rect x="252" y="98" width="6" height="14" fill="var(--wood)"/><path fill="var(--tree1)" d="M255 42L266 69H244ZM255 55L270 85H240ZM255 70L273 104H237Z"/><rect x="369" y="102" width="6" height="10" fill="var(--wood)"/><path fill="var(--tree1)" d="M372 62L380 81H364ZM372 71L382 93H362ZM372 82L385 106H359Z"/><rect x="467" y="99" width="6" height="13" fill="var(--wood)"/><path fill="var(--tree1)" d="M470 46L480 71H460ZM470 58L484 87H456ZM470 72L487 104H453Z"/><rect x="582" y="100" width="6" height="12" fill="var(--wood)"/><path fill="var(--tree1)" d="M585 54L594 76H576ZM585 64L597 90H573ZM585 77L600 105H570Z"/><rect x="665" y="98" width="6" height="14" fill="var(--wood)"/><path fill="var(--tree1)" d="M668 40L679 67H657ZM668 53L683 85H653ZM668 69L687 103H649Z"/><rect x="11" y="106" width="6" height="18" fill="var(--wood)"/><path fill="var(--tree2)" d="M14 36L28 69H0ZM14 52L32 91H-4ZM14 71L37 113H-9Z"/><rect x="75" y="111" width="6" height="13" fill="var(--wood)"/><path fill="var(--tree2)" d="M78 58L88 83H68ZM78 70L92 99H64ZM78 84L95 116H61Z"/><rect x="197" y="114" width="6" height="10" fill="var(--wood)"/><path fill="var(--tree2)" d="M200 76L207 94H193ZM200 85L210 106H190ZM200 95L212 118H188Z"/><rect x="527" y="114" width="6" height="10" fill="var(--wood)"/><path fill="var(--tree2)" d="M530 72L538 92H522ZM530 81L541 104H519ZM530 93L544 118H516Z"/><rect x="622" y="106" width="6" height="18" fill="var(--wood)"/><path fill="var(--tree2)" d="M625 34L639 68H611ZM625 50L644 90H606ZM625 70L648 113H602Z"/><rect x="691" y="112" width="6" height="12" fill="var(--wood)"/><path fill="var(--tree2)" d="M694 64L703 87H685ZM694 75L706 101H682ZM694 88L710 117H678Z"/><path fill="var(--tree1)" d="M182 58L191 80H173ZM182 68L194 94H170ZM182 81L197 113H167Z"/><path fill="var(--tree1)" d="M228 72L235 89H221ZM228 80L237 99H219ZM228 90L239 114H217Z"/><path fill="var(--tree1)" d="M300 64L308 84H292ZM300 73L311 96H289ZM300 85L314 113H286Z"/><path fill="var(--tree1)" d="M330 40L342 69H318ZM330 54L346 87H314ZM330 70L350 112H310Z"/><path fill="var(--tree1)" d="M420 68L427 86H413ZM420 77L430 98H410ZM420 87L432 114H408Z"/><path fill="var(--tree1)" d="M500 60L509 81H491ZM500 70L512 95H488ZM500 82L515 113H485Z"/><path fill="var(--tree2)" d="M168 54L179 81H157ZM168 67L183 97H153ZM168 82L186 120H150Z"/><path fill="var(--tree2)" d="M280 82L287 98H273ZM280 90L289 108H271ZM280 99L291 122H269Z"/><path fill="var(--tree2)" d="M352 68L361 89H343ZM352 78L364 103H340ZM352 90L367 121H337Z"/><path fill="var(--tree2)" d="M402 42L415 73H389ZM402 57L419 93H385ZM402 75L423 120H381Z"/><path fill="var(--tree2)" d="M448 62L458 86H438ZM448 73L461 100H435ZM448 87L464 121H432Z"/><path fill="var(--tree2)" d="M0 114Q175 100 350 115T700 110V124H0Z"/></svg>
+  <svg class="branch" viewBox="0 0 200 130" aria-hidden="true"><g fill="none" stroke="var(--wood)" stroke-linecap="round"><path stroke-width="6" d="M204 8Q140 18 104 50T28 74"/><path stroke-width="3" d="M132 34Q112 16 82 18M90 59Q92 84 72 100M160 20Q158 46 138 62"/></g><g transform="translate(30 74) scale(1.1)"><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(0)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(72)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(144)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(216)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(288)"/><circle r="3.2" fill="#8f3d4a"/></g><g transform="translate(82 19) scale(1)"><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(0)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(72)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(144)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(216)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(288)"/><circle r="3.2" fill="#8f3d4a"/></g><g transform="translate(72 100) scale(0.85)"><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(0)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(72)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(144)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(216)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(288)"/><circle r="3.2" fill="#8f3d4a"/></g><g transform="translate(104 50) scale(1.25)"><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(0)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(72)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(144)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(216)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(288)"/><circle r="3.2" fill="#8f3d4a"/></g><g transform="translate(138 63) scale(0.9)"><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(0)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(72)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(144)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(216)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(288)"/><circle r="3.2" fill="#8f3d4a"/></g><g transform="translate(150 20) scale(1.05)"><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(0)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(72)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(144)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(216)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(288)"/><circle r="3.2" fill="#8f3d4a"/></g><g transform="translate(56 68) scale(0.65)"><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(0)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(72)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(144)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(216)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(288)"/><circle r="3.2" fill="#8f3d4a"/></g><g transform="translate(116 24) scale(0.6)"><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(0)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(72)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(144)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(216)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(288)"/><circle r="3.2" fill="#8f3d4a"/></g><g transform="translate(184 13) scale(0.9)"><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(0)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(72)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(144)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(216)"/><ellipse cy="-7" rx="5" ry="7.5" fill="var(--petal)" transform="rotate(288)"/><circle r="3.2" fill="#8f3d4a"/></g></svg><div class="petals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</header>
+<div class="stats">
+  <div class="stat"><span>Tổng dự trù</span><b id="sTotal"></b><span id="sCount"></span></div>
+  <div class="stat"><span>Đã chi</span><b id="sPaid"></b><span id="sPct"></span></div>
+  <div class="stat"><span>Mỗi người</span><b id="sEach"></b><span>chia đôi</span></div>
+  <div class="stat"><span>Lịch trình</span><b id="sDone"></b><span>mục đã xong</span></div>
+</div>
+<nav class="tabs" role="tablist">
+  <button role="tab" data-tab="lich-trinh">Lịch trình</button>
+  <button role="tab" data-tab="chi-phi">Chi phí</button>
+</nav>
+
+<section id="lich-trinh">
+  <div class="head"><h2>Lịch trình từng ngày</h2><button class="pri" data-add="plan">Thêm hoạt động</button></div>
+  <div class="mute">Đi xong thì tích vào ô.</div>
+  <div id="days"></div>
+</section>
+
+<section id="chi-phi" hidden>
+  <div class="head"><h2>Chi phí</h2><button class="pri" data-add="costs">Thêm khoản chi</button></div>
+  <div class="mute">Nhập tiền ở ô “Chi phí” của từng hoạt động bên Lịch trình, khoản đó tự hiện ở đây. Ở đây chỉ cần chọn người trả và tích “Đã chi”.</div>
+  <div class="two" style="margin-top:12px">
+    <div class="box"><strong>Theo hạng mục</strong><div id="cats" style="margin-top:8px"></div></div>
+    <div class="box"><strong>Chia tiền</strong><div id="split" style="margin-top:8px"></div><button class="link" id="rename">Đổi tên hai người</button></div>
+  </div>
+  <h3>Chi phí theo ngày</h3>
+  <div class="daysum" id="daySum"></div>
+  <div id="costList"></div>
+</section>
+
+<p class="note" id="sync" role="status"></p>
+<p class="note">Theo báo chí, đêm 31/12 có chương trình chào năm mới tại Quảng trường Lâm Viên từ 20:00 (vào cửa tự do), không gian hoa duy trì đến 3/1. Giá vé, giờ xe và phòng dịp lễ có thể khác, nên kiểm tra lại trước khi đi.</p>
+  <svg class="foot" viewBox="0 0 700 124" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect x="37" y="100" width="6" height="12" fill="var(--wood)"/><path fill="var(--tree1)" d="M40 50L50 74H30ZM40 61L53 88H27ZM40 75L56 105H24Z"/><rect x="147" y="101" width="6" height="11" fill="var(--wood)"/><path fill="var(--tree1)" d="M150 58L158 79H142ZM150 68L161 91H139ZM150 80L164 106H136Z"/><rect x="252" y="98" width="6" height="14" fill="var(--wood)"/><path fill="var(--tree1)" d="M255 42L266 69H244ZM255 55L270 85H240ZM255 70L273 104H237Z"/><rect x="369" y="102" width="6" height="10" fill="var(--wood)"/><path fill="var(--tree1)" d="M372 62L380 81H364ZM372 71L382 93H362ZM372 82L385 106H359Z"/><rect x="467" y="99" width="6" height="13" fill="var(--wood)"/><path fill="var(--tree1)" d="M470 46L480 71H460ZM470 58L484 87H456ZM470 72L487 104H453Z"/><rect x="582" y="100" width="6" height="12" fill="var(--wood)"/><path fill="var(--tree1)" d="M585 54L594 76H576ZM585 64L597 90H573ZM585 77L600 105H570Z"/><rect x="665" y="98" width="6" height="14" fill="var(--wood)"/><path fill="var(--tree1)" d="M668 40L679 67H657ZM668 53L683 85H653ZM668 69L687 103H649Z"/><rect x="11" y="106" width="6" height="18" fill="var(--wood)"/><path fill="var(--tree2)" d="M14 36L28 69H0ZM14 52L32 91H-4ZM14 71L37 113H-9Z"/><rect x="75" y="111" width="6" height="13" fill="var(--wood)"/><path fill="var(--tree2)" d="M78 58L88 83H68ZM78 70L92 99H64ZM78 84L95 116H61Z"/><rect x="197" y="114" width="6" height="10" fill="var(--wood)"/><path fill="var(--tree2)" d="M200 76L207 94H193ZM200 85L210 106H190ZM200 95L212 118H188Z"/><rect x="527" y="114" width="6" height="10" fill="var(--wood)"/><path fill="var(--tree2)" d="M530 72L538 92H522ZM530 81L541 104H519ZM530 93L544 118H516Z"/><rect x="622" y="106" width="6" height="18" fill="var(--wood)"/><path fill="var(--tree2)" d="M625 34L639 68H611ZM625 50L644 90H606ZM625 70L648 113H602Z"/><rect x="691" y="112" width="6" height="12" fill="var(--wood)"/><path fill="var(--tree2)" d="M694 64L703 87H685ZM694 75L706 101H682ZM694 88L710 117H678Z"/><path fill="var(--tree1)" d="M182 58L191 80H173ZM182 68L194 94H170ZM182 81L197 113H167Z"/><path fill="var(--tree1)" d="M228 72L235 89H221ZM228 80L237 99H219ZM228 90L239 114H217Z"/><path fill="var(--tree1)" d="M300 64L308 84H292ZM300 73L311 96H289ZM300 85L314 113H286Z"/><path fill="var(--tree1)" d="M330 40L342 69H318ZM330 54L346 87H314ZM330 70L350 112H310Z"/><path fill="var(--tree1)" d="M420 68L427 86H413ZM420 77L430 98H410ZM420 87L432 114H408Z"/><path fill="var(--tree1)" d="M500 60L509 81H491ZM500 70L512 95H488ZM500 82L515 113H485Z"/><path fill="var(--tree2)" d="M168 54L179 81H157ZM168 67L183 97H153ZM168 82L186 120H150Z"/><path fill="var(--tree2)" d="M280 82L287 98H273ZM280 90L289 108H271ZM280 99L291 122H269Z"/><path fill="var(--tree2)" d="M352 68L361 89H343ZM352 78L364 103H340ZM352 90L367 121H337Z"/><path fill="var(--tree2)" d="M402 42L415 73H389ZM402 57L419 93H385ZM402 75L423 120H381Z"/><path fill="var(--tree2)" d="M448 62L458 86H438ZM448 73L461 100H435ZM448 87L464 121H432Z"/><path fill="var(--tree2)" d="M0 114Q175 100 350 115T700 110V124H0Z"/></svg>
+</div>
+
+<dialog id="dlg"><form id="form"></form></dialog>
+
+<script>
+const DAYS=[["2026-12-30","Thứ Tư 30/12 · Lên xe đêm"],["2026-12-31","Thứ Năm 31/12 · Tới nơi và đón giao thừa"],["2027-01-01","Thứ Sáu 1/1 · Ngày đầu năm thong thả"],["2027-01-02","Thứ Bảy 2/1 · Săn mây, phía Đông"],["2027-01-03","Chủ nhật 3/1 · Mua quà và về"]];
+const CATS=["Di chuyển","Lưu trú","Ăn uống","Vé tham quan","Cà phê, vui chơi","Mua sắm","Dự phòng","Phát sinh"];
+const P=(id,date,time,title,place,note)=>({id,date,time,title,place,note,done:false,hint:true});
+const C=(id,title,amount,cat,status="plan")=>({id,title,amount,cat,status,payer:status==="paid"?"a":"",note:""});
+const BASE={
+plan:[
+{...P("p01","2026-12-30","22:05","Xe từ BX Miền Đông mới đi Đà Lạt","Bến xe Miền Đông mới","Xe đêm, dự kiến 07:05 sáng 31/12 tới Đà Lạt."),cost:646000,cat:"Di chuyển",paid:true,payer:"a",costTitle:"Xe đi Đà Lạt, 2 vé"},
+P("p20","2026-12-31","07:05","Tới Đà Lạt, xuống xe","53 Xô Viết Nghệ Tĩnh Đà Lạt","Giờ dự kiến."),
+P("p02","2026-12-31","07:30","Qua nhận xe máy","400 Hai Bà Trưng Đà Lạt","Từ điểm xuống xe qua 400 Hai Bà Trưng trước."),
+{...P("p21","2026-12-31","08:00","Ăn sáng bánh mì xíu mại","41 Yếu Kiêu Đà Lạt","35.000 ₫/người."),cost:70000,costTitle:"Ăn sáng bánh mì xíu mại, 2 người"},
+{...P("p22","2026-12-31","08:45","Thuê quần áo","105/24 Hai Bà Trưng Đà Lạt","Dự kiến 250.000 ₫/người."),cost:500000,costTitle:"Thuê quần áo, 2 người"},
+P("p23","2026-12-31","10:30","Liên lạc home hỏi check-in sớm","","Hỏi xem đã nhận phòng được chưa."),
+{...P("p24","2026-12-31","11:30","Ăn trưa Tiệm cơm hồi đó","Tiệm cơm hồi đó Đà Lạt","69.000 ₫/người."),cost:138000,costTitle:"Ăn trưa Tiệm cơm hồi đó, 2 người"},
+P("p19","2026-12-31","13:00","Check-in home, nghỉ ngơi, soạn đồ","Bear Homestay 111 Nguyễn Trung Trực Đà Lạt","111 Nguyễn Trung Trực. Tìm “Bear Homestay” trên bản đồ sẽ nhanh và chính xác hơn."),
+{...P("p04","2026-12-31","18:00","Ăn tối lẩu gà lá é Cao Phụng","10/2 KQH Hoàng Văn Thụ Đà Lạt","10/2 KQH đường Hoàng Văn Thụ."),cost:260000,costTitle:"Lẩu gà lá é Cao Phụng, 2 người"},
+{...P("p05","2026-12-31","19:30","Dạo Quảng trường Lâm Viên, chụp hình, ăn vặt","Quảng trường Lâm Viên",""),cost:50000,costTitle:"Ăn vặt ở Quảng trường Lâm Viên, 2 người"},
+P("p25","2026-12-31","23:30","Countdown chào năm mới 1/1","Quảng trường Lâm Viên","Mặc áo ấm, hẹn điểm gặp nếu lạc."),
+P("p06","2027-01-01","09:00","Ngủ dậy trễ, ăn sáng","",""),
+P("p07","2027-01-01","10:30","Nhà thờ Con Gà, dạo phố","Nhà thờ Con Gà Đà Lạt",""),
+{...P("p08","2027-01-01","13:30","Thác Datanla","Khu du lịch thác Datanla","Máng trượt tính vé riêng, chưa có trong dự trù."),cost:160000,cat:"Vé tham quan",costTitle:"Vé Datanla, 2 người"},
+P("p18","2027-01-01","15:30","Thiền viện Trúc Lâm, hồ Tuyền Lâm","Thiền viện Trúc Lâm Đà Lạt","Ăn mặc kín đáo."),
+P("p09","2027-01-01","18:30","Chợ đêm, sữa đậu nành nóng","Chợ Đà Lạt",""),
+P("p10","2027-01-02","04:45","Săn mây đồi chè Cầu Đất","Đồi chè Cầu Đất","Cách trung tâm khoảng 25 km, đường sáng sớm lạnh và có sương."),
+P("p11","2027-01-02","10:00","Chùa Linh Phước","Chùa Linh Phước Trại Mát",""),
+P("p12","2027-01-02","14:00","Phiên chợ hoa, Quảng trường Lâm Viên","Quảng trường Lâm Viên","Đi dạo, chụp ảnh."),
+P("p13","2027-01-02","17:30","Cà phê ngắm hoàng hôn","Quán cà phê view đồi Đà Lạt",""),
+P("p14","2027-01-02","19:00","Bánh ướt lòng gà, kem bơ","Bánh ướt lòng gà Đà Lạt",""),
+P("p15","2027-01-03","08:30","Chợ Đà Lạt mua đặc sản","Chợ Đà Lạt",""),
+P("p16","2027-01-03","11:00","Trả phòng, trả xe máy","",""),
+{...P("p17","2027-01-03","12:00","Xe Đà Lạt → Sài Gòn","","Đã mua 2 vé. Giờ tạm, sửa theo giờ trên vé."),cost:1000000,cat:"Di chuyển",paid:true,payer:"a",costTitle:"Xe về Sài Gòn, 2 vé"}],
+costs:[
+{...C("c02","Lưu trú, tiền cọc",700000,"Lưu trú","paid"),ref:"p19"},
+{...C("c12","Lưu trú, còn phải trả (tổng 1.700.000)",1000000,"Lưu trú"),ref:"p19"},
+{...C("c03","Thuê xe máy, tiền cọc",270000,"Di chuyển","paid"),ref:"p02"},
+{...C("c13","Thuê xe máy, còn phải trả (tổng 540.000)",270000,"Di chuyển"),ref:"p02"},
+C("c04","Xăng",120000,"Di chuyển"),
+C("c05","Ăn uống 1/1 đến 3/1 cho 2 người",1000000,"Ăn uống"),
+C("c08","Cà phê và ăn vặt",300000,"Cà phê, vui chơi"),
+C("c09","Đặc sản làm quà",200000,"Mua sắm"),
+C("c10","Dự phòng (phụ thu lễ, taxi, thuốc)",400000,"Dự phòng")]};
+
+for(const x of BASE.plan){const c={p05:"Ăn uống",p21:"Ăn uống",p22:"Cà phê, vui chơi",p24:"Ăn uống",p04:"Ăn uống",p06:"Ăn uống",p09:"Ăn uống",p14:"Ăn uống",p13:"Cà phê, vui chơi",p08:"Vé tham quan"}[x.id];if(c)x.cat=c}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const money=n=>Math.round(n).toLocaleString("vi-VN")+" ₫";
+const KEY="dalat-2n-v1";
+let over={plan:{},costs:{},meta:{}},db=null,armed="",editing=null;
+try{Object.assign(over,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
+
+// Dữ liệu = gợi ý mặc định + phần hai bạn đã sửa (xóa = đánh dấu deleted)
+function items(kind){
+  const m=new Map(BASE[kind].map(x=>[x.id,x]));
+  for(const [id,v] of Object.entries(over[kind]))m.set(id,{...v,id});
+  return [...m.values()].filter(x=>!x.deleted);
+}
+function allCosts(plan){
+  const byId=new Map(plan.map(x=>[x.id,x]));
+  const linked=plan.filter(x=>Number(x.cost)>0).map(x=>({id:"L-"+x.id,from:x.id,title:x.costTitle||x.title,amount:Number(x.cost),cat:x.cat||"Phát sinh",status:x.paid?"paid":"plan",payer:x.payer||"",note:"",at:x}));
+  const own=items("costs").map(x=>({...x,at:byId.get(x.ref)}));
+  const key=x=>x.at?x.at.date+x.at.time:"9999";
+  return [...linked,...own].sort((a,b)=>key(a).localeCompare(key(b)));
+}
+const when=p=>{const [,m,d]=p.date.split("-");return `${Number(d)}/${Number(m)} · ${p.time} · ${p.place||p.title}`};
+const names=()=>{const n=over.meta.names||{};return{a:n.a||"Anh",b:n.b||"Em"}};
+
+async function save(kind,id,data){
+  over[kind][id]=data;render();
+  if(db){
+    try{await db.doc(kind+"/"+id).set(data)}
+    catch(e){$("sync").textContent="Chưa lưu được thay đổi vừa rồi. Bạn có thể chỉ có quyền xem; hãy tải lại trang và thử lại."}
+  }else{
+    try{localStorage.setItem(KEY,JSON.stringify(over))}catch(e){$("sync").textContent="Trình duyệt này không cho lưu, thay đổi sẽ mất khi tải lại."}
+  }
+}
+
+function render(){
+  const plan=items("plan").sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time)),costs=allCosts(plan),n=names();
+  const act=document.activeElement,keep=act&&act.id?{id:act.id,v:act.value,dirty:act.value!==act.defaultValue,num:act.dataset.cost}:null;
+  const sum=l=>l.reduce((s,x)=>s+(Number(x.amount)||0),0);
+  const total=sum(costs),paid=costs.filter(x=>x.status==="paid"),spent=sum(paid);
+  $("sTotal").textContent=money(total);$("sCount").textContent=costs.length+" khoản";
+  $("sPaid").textContent=money(spent);$("sPct").textContent=(total?Math.round(spent/total*100):0)+"% dự trù";
+  $("sEach").textContent=money(total/2);
+  $("sDone").textContent=plan.filter(x=>x.done).length+"/"+plan.length;
+
+  $("days").innerHTML=DAYS.map(([d,label])=>{
+    const list=plan.filter(x=>x.date===d);
+    return `<h3>${label}</h3><ol>`+(list.map(x=>`<li class="it ${x.done?"done":""}">
+      <time>${esc(x.time)}</time>
+      <input type="checkbox" id="k-${esc(x.id)}" data-check="${esc(x.id)}" ${x.done?"checked":""} aria-label="Đã xong: ${esc(x.title)}">
+      <div><strong>${esc(x.title)}</strong>
+      ${x.note?`<div class="mute">${esc(x.note)}</div>`:""}
+      <div class="money"><label for="m-${esc(x.id)}">Chi phí (₫)</label>
+      <input id="m-${esc(x.id)}" type="number" min="0" step="1000" inputmode="numeric" data-cost="${esc(x.id)}" value="${Number(x.cost)||""}" placeholder="0">
+      <span class="mute">${Number(x.cost)>0?money(Number(x.cost))+(x.paid?" · đã chi":" · dự kiến"):""}</span></div>
+      ${costs.filter(c=>!c.from&&c.at&&c.at.id===x.id).map(c=>`<div class="mute">Đã có bên Chi phí: ${esc(c.title)}, ${money(Number(c.amount)||0)}</div>`).join("")}
+      <div class="acts">${x.place?`<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(x.place)}">Bản đồ</a>`:""}${btns("plan",x.id)}</div></div></li>`).join("")||'<li class="mute">Chưa có hoạt động. Bấm “Thêm lịch trình” bên dưới.</li>')+`</ol><button class="addday" data-add="plan" data-date="${d}">+ Thêm lịch trình ngày ${Number(d.slice(8))}/${Number(d.slice(5,7))}</button>`;
+  }).join("");
+
+  $("cats").innerHTML=CATS.map(c=>{const v=sum(costs.filter(x=>x.cat===c));return v?`<div class="row"><span>${c}</span><span>${money(v)}</span></div><div class="bar"><i style="width:${v/total*100}%"></i></div>`:""}).join("")||'<div class="mute">Chưa có khoản nào.</div>';
+
+  const by=k=>sum(paid.filter(x=>x.payer===k)),a=by("a"),b=by("b"),diff=(a-b)/2;
+  const unknown=paid.filter(x=>!x.payer).length;
+  $("split").innerHTML=`<div class="row"><span>${esc(n.a)} đã trả</span><b>${money(a)}</b></div><div class="row"><span>${esc(n.b)} đã trả</span><b>${money(b)}</b></div><div class="row"><span>Trả chung</span><b>${money(by("c"))}</b></div>
+    <p>${diff>0?`${esc(n.b)} chuyển ${esc(n.a)} <b>${money(diff)}</b>`:diff<0?`${esc(n.a)} chuyển ${esc(n.b)} <b>${money(-diff)}</b>`:"Hiện không ai nợ ai."}</p>
+    ${unknown?`<div class="mute">${unknown} khoản đã chi chưa chọn người trả, chưa tính vào đây.</div>`:""}`;
+
+  const isFixed=x=>x.cat==="Lưu trú"||["p01","p17"].includes(x.from)||["c02","c12","c03","c13"].includes(x.id);
+  const dm=d=>`${Number(d.slice(8))}/${Number(d.slice(5,7))}`;
+  const row=x=>`<li class="ex"><div>
+    <div class="when">${isFixed(x)?"Khoản cố định":x.at?esc(when(x.at)):"Chi chung cả chuyến"}</div>
+    <strong>${esc(x.title)}</strong>
+    <div class="mute">${esc(x.cat)}${x.from?" · từ Lịch trình":""}${x.note?" · "+esc(x.note):""}</div>
+    <div class="pay"><select id="w-${esc(x.id)}" data-payer="${esc(x.id)}" aria-label="Người trả: ${esc(x.title)}">${opts([["","Ai trả?"],["a",n.a+" trả"],["b",n.b+" trả"],["c","Chung"]],x.payer||"")}</select>
+    <label><input type="checkbox" id="c-${esc(x.id)}" data-paid="${esc(x.id)}" ${x.status==="paid"?"checked":""}> Đã chi</label></div>
+    <div class="acts">${x.from?btns("plan",x.from).split("</button>")[0]+"</button>":btns("costs",x.id)}</div></div>
+    <div class="amt">${money(Number(x.amount)||0)}</div></li>`;
+  const groups=[{key:"fixed",name:"Khoản cố định",list:costs.filter(isFixed)},
+    ...DAYS.map(([d])=>({key:d,name:"Ngày "+dm(d),list:costs.filter(x=>!isFixed(x)&&x.at?.date===d)})).filter(g=>g.list.length||g.key>"2026-12-30"),
+    {key:"all",name:"Chi chung",list:costs.filter(x=>!isFixed(x)&&!x.at)}];
+  $("daySum").innerHTML=groups.map(g=>`<button data-jump="${g.key}"><span>${g.name}</span><b>${money(sum(g.list))}</b></button>`).join("");
+  $("costList").innerHTML=groups.map(g=>`<h3 class="grp" id="g-${g.key}" tabindex="-1"><span>${g.name}</span><span>${money(sum(g.list))}</span></h3><ol>${g.list.map(row).join("")||'<li class="mute">Chưa có khoản nào.</li>'}</ol>`).join("");
+  if(keep){const el=$(keep.id);if(el&&el!==document.activeElement){el.focus({preventScroll:true});if(keep.dirty&&keep.num)el.value=keep.v}}
+}
+const btns=(k,id)=>`<button class="link" data-edit="${k}:${esc(id)}">Sửa</button><button class="link" data-del="${k}:${esc(id)}">${armed===k+":"+id?"Bấm lần nữa để xóa":"Xóa"}</button>`;
+
+const opts=(list,cur)=>list.map(([v,t])=>`<option value="${v}" ${v===cur?"selected":""}>${esc(t)}</option>`).join("");
+const field=(label,name,val,type="text",extra="")=>`<label>${label}<input id="f-${name}" name="${name}" type="${type}" value="${esc(val)}" ${extra}></label>`;
+
+function openForm(kind,x,date){
+  editing={kind,x};const n=names();let h;
+  if(kind==="plan"){
+    h=`<h2>${x?"Sửa":"Thêm"} hoạt động</h2><label>Ngày<select id="f-date" name="date">${opts(DAYS.map(d=>[d[0],d[1].split(" · ")[0]]),x?.date||date)}</select></label>`
+      +field("Giờ","time",x?.time||"09:00","time","required")+field("Hoạt động","title",x?.title||"","text","required")
+      +field("Địa điểm (để mở bản đồ)","place",x?.place||"")+field("Ghi chú","note",x?.note||"")
+      +field("Chi phí (₫), để trống nếu không tốn","cost",x?.cost||"","number",'min="0" step="1000" inputmode="numeric"')
+      +`<label>Hạng mục chi<select id="f-cat" name="cat">${opts(CATS.map(c=>[c,c]),x?.cat||"Phát sinh")}</select></label>`;
+  }else if(kind==="costs"){
+    h=`<h2>${x?"Sửa":"Thêm"} khoản chi</h2>`+field("Khoản","title",x?.title||"","text","required")
+      +field("Số tiền (₫)","amount",x?.amount??"","number",'min="0" step="1000" inputmode="numeric" required')
+      +`<label>Hạng mục<select id="f-cat" name="cat">${opts(CATS.map(c=>[c,c]),x?.cat)}</select></label>
+      <label>Người trả<select id="f-payer" name="payer">${opts([["","Chưa rõ"],["a",n.a],["b",n.b],["c","Chung"]],x?.payer||"")}</select></label>
+      <label>Trạng thái<select id="f-status" name="status">${opts([["plan","Dự kiến"],["paid","Đã chi"]],x?.status)}</select></label>`
+      +field("Ghi chú","note",x?.note||"");
+  }else{
+    h="<h2>Tên hai người</h2>"+field("Người thứ nhất","a",n.a,"text","required")+field("Người thứ hai","b",n.b,"text","required");
+  }
+  $("form").innerHTML=h+'<div class="head"><button type="button" id="cancel">Hủy</button><button class="pri">Lưu</button></div>';
+  $("dlg").showModal();
+}
+$("form").addEventListener("submit",e=>{
+  e.preventDefault();
+  const v=Object.fromEntries(new FormData(e.target)),{kind,x}=editing;
+  $("dlg").close();
+  if(kind==="meta")return save("meta","names",v);
+  const id=x?.id||kind[0]+Date.now().toString(36);
+  const {id:_,...old}=x||{};
+  if(kind==="costs")v.amount=Number(v.amount)||0;
+  if(kind==="plan")v.cost=Number(v.cost)||0;
+  if(kind==="plan"&&x&&v.title!==x.title)old.costTitle="";
+  save(kind,id,{...(kind==="plan"?{done:false}:{}),...old,...v,hint:false});
+});
+
+const find=(k,id)=>items(k).find(x=>x.id===id);
+const patch=(k,id,p)=>{const {id:_,...d}=find(k,id);save(k,id,{...d,...p})};
+document.addEventListener("click",e=>{
+  const t=e.target.closest("button");if(!t)return;
+  const d=t.dataset;
+  if(d.tab){history.replaceState(null,"","#"+d.tab);show()}
+  else if(d.jump){const h=$("g-"+d.jump);h.focus({preventScroll:true});h.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})}
+  else if(d.add)openForm(d.add,undefined,d.date);
+  else if(d.edit){const [k,id]=d.edit.split(":");openForm(k,find(k,id))}
+  else if(d.del){
+    if(armed!==d.del){armed=d.del;render();return}
+    const [k,id]=d.del.split(":");armed="";save(k,id,{deleted:true});
+  }
+  else if(t.id==="rename")openForm("meta");
+  else if(t.id==="cancel")$("dlg").close();
+});
+function setPay(id,p){
+  if(id.startsWith("L-"))patch("plan",id.slice(2),"status" in p?{paid:p.status==="paid"}:p);
+  else patch("costs",id,p);
+}
+document.addEventListener("change",e=>{
+  const t=e.target,d=t.dataset,val=t.value,on=t.checked;
+  // chờ một nhịp để cú chạm tiếp theo không bị mất khi vẽ lại
+  setTimeout(()=>{
+    if(d.check)patch("plan",d.check,{done:on});
+    if(d.cost)patch("plan",d.cost,{cost:Math.max(0,Number(val)||0)});
+    if(d.paid)setPay(d.paid,{status:on?"paid":"plan"});
+    if(d.payer)setPay(d.payer,{payer:val});
+  },150);
+});
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.dataset.cost)e.target.blur()});
+function show(){
+  const tab=location.hash==="#chi-phi"?"chi-phi":"lich-trinh";
+  for(const b of document.querySelectorAll("[data-tab]")){b.setAttribute("aria-selected",b.dataset.tab===tab);$(b.dataset.tab).hidden=b.dataset.tab!==tab}
+}
+addEventListener("hashchange",show);
+
+const today=new Date();today.setHours(0,0,0,0);
+const left=Math.round((new Date(2026,11,30)-today)/864e5);
+$("cd").textContent=left>0?`Còn ${left} ngày nữa khởi hành`:left>=-4?"Đang trong chuyến đi":"Chuyến đi đã xong";
+
+render();show();
+(async()=>{
+  const local="Thay đổi đang được lưu trên trình duyệt của máy này.";
+  let got=null;
+  try{got=window.claude?.use?await window.claude.use("db"):null}catch(e){}
+  if(!got){$("sync").textContent=local;return}
+  db=got;over={plan:{},costs:{},meta:{}};render();
+  $("sync").textContent="Đang tải dữ liệu chung…";
+  for(const k of ["plan","costs","meta"]){
+    db.collection(k).onSnapshot(s=>{
+      over[k]=Object.fromEntries(s.docs.map(d=>[d.id,{...d.data()}]));
+      $("sync").textContent="Thay đổi được lưu chung cho những người có quyền chỉnh sửa trang.";render();
+    },()=>{$("sync").textContent="Không tải được dữ liệu đã lưu. Hãy tải lại trang."});
+  }
+})();
+</script>
+
+</body></html>
